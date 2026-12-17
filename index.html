@@ -10,7 +10,7 @@
     />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'"
+      content="default-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://portfolio-events.novelclout2.chatgpt.site"
     />
     <title>Портфолио Егора Казанцева · Разработка для бизнеса</title>
     <link rel="canonical" href="https://gios0201-ops.github.io/" />
@@ -33,19 +33,24 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="alternate" hreflang="ru" href="https://gios0201-ops.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://gios0201-ops.github.io/en/" />
+    <meta name="referrer" content="no-referrer" />
+    <script defer src="/brief.js"></script>
   </head>
   <body id="top">
     <a class="skip" href="#approach">К описанию подхода</a>
     <header class="frame">
       <a class="brand" href="#top"
-        ><img src="./mark.svg" width="36" height="36" alt="" />Егор Казанцев</a
+        ><img src="/mark.svg" width="36" height="36" alt="" />Егор Казанцев</a
       >
       <nav aria-label="Основное меню">
         <a href="#approach">Подход</a><a href="#stack">Технологии</a>
+        <a class="lang" hreflang="en" lang="en" aria-label="English" href="/en/">EN</a>
         <a class="pill" href="https://github.com/gios0201-ops"
-          >GitHub <span class="external" aria-hidden="true">↑</span></a
+          >GitHub </a
         >
       </nav>
     </header>
@@ -60,18 +65,18 @@
             от отдельной операции до работы нескольких отделов.
           </p>
           <div class="links">
-            <a class="primary" href="https://t.me/KEgor_IT"
+            <a class="primary" href="#brief"
               >Обсудить задачу
-              <span class="external" aria-hidden="true">↑</span></a
+              </a
             >
             <a class="secondary" href="#approach"
-              >Как я работаю <span aria-hidden="true">↓</span></a
+              >Как я работаю </a
             >
           </div>
         </div>
         <img
           class="layers"
-          src="./layers.svg"
+          src="/layers.svg"
           width="560"
           height="480"
           alt=""
@@ -124,25 +129,43 @@
           </div>
         </dl>
       </section>
-      <section class="invitation" aria-labelledby="contact">
-        <h2 id="contact">С чего начать?</h2>
-        <p>
-          Расскажите, как сейчас устроена работа и что хотелось бы упростить.
-          Для первого разговора достаточно пары предложений.
-        </p>
-        <a class="primary" href="https://t.me/KEgor_IT"
-          >Написать в Telegram
-          <span class="external" aria-hidden="true">↑</span></a
-        >
+      <section id="brief" aria-labelledby="contact">
+        <div class="explain">
+          <h2 id="contact">Обсудим задачу?</h2>
+          <p>Ответьте на три вопроса. Из ответов получится черновик сообщения. Вы сможете изменить его и отправить мне в Telegram.</p>
+          <a class="direct" href="https://t.me/KEgor_IT">Написать напрямую · @KEgor_IT</a>
+        </div>
+        <form id="request" hidden autocomplete="off">
+          <div class="meter" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p class="step" aria-live="polite"></p>
+          <fieldset><legend tabindex="-1"></legend><div class="answers"></div></fieldset>
+          <div class="note" hidden>
+            <label for="notes">Что важно учесть?</label>
+            <textarea id="notes" rows="3" maxlength="350" placeholder="Например, заявки теряются между почтой и CRM"></textarea>
+            <small>Необязательно. Без паролей и конфиденциальных данных.</small>
+          </div>
+          <div class="draft" hidden>
+            <label for="message">Ваше сообщение</label>
+            <textarea id="message" rows="7" maxlength="850"></textarea>
+            <small>При открытии Telegram текст попадёт в ссылку и может сохраниться в истории браузера. Чтобы отправить заявку, нажмите «Отправить» в чате.</small>
+          </div>
+          <div class="controls">
+            <button type="button" class="back">Назад</button>
+            <button type="button" class="copy">Скопировать</button>
+            <button type="submit" class="primary">Далее</button>
+          </div>
+          <small id="status" role="status"></small>
+        </form>
+        <small class="privacy">Сайт считает просмотры и переходы по дням без cookies. Текст заявки в статистику не попадает.</small>
       </section>
     </main>
     <footer class="frame">
       <a class="brand" href="#top"
-        ><img src="./mark.svg" width="30" height="30" alt="" />Егор Казанцев</a
+        ><img src="/mark.svg" width="30" height="30" alt="" />Егор Казанцев</a
       >
       <a class="contact" href="https://t.me/KEgor_IT"
         >Telegram @KEgor_IT
-        <span class="external" aria-hidden="true">↑</span></a
+        </a
       >
       <a class="up" href="#top" aria-label="Наверх">↑</a>
     </footer>
